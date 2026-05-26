@@ -1,4 +1,4 @@
-# Sunset Bistro Website
+# Ridamaya 
 
 A professional static website built from scratch for a local café. This project includes a modern landing page, menu preview, about section, testimonials, location details, and contact form.
 
